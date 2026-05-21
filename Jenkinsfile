@@ -20,27 +20,27 @@ pipeline {
         choice(name: 'CHOICE', choices: ['One', 'Two', 'Three'], description: 'Pick something')
         password(name: 'PASSWORD', defaultValue: 'SECRET', description: 'Enter a password')
     }
-// // This is build section
-//     stages {
-//         stage('Build') { 
-//             steps {
-//                 script{
-//                     sh """
-//                         echo "Building" 
-//                         echo $COURSE
-//                         sleep 10
-//                         env
+// This is build section
+    stages {
+        stage('Build') { 
+            steps {
+                script{
+                    sh """
+                        echo "Building" 
+                        echo $COURSE
+                        sleep 10
+                        env
 
-//                         echo "Hello ${params.PERSON}"
-//                         echo "Biography: ${params.BIOGRAPHY}"
-//                         echo "Toggle: ${params.TOGGLE}"
-//                         echo "Choice: ${params.CHOICE}"
-//                         echo "Password: ${params.PASSWORD}"
-//                     """
-//                 }
+                        echo "Hello ${params.PERSON}"
+                        echo "Biography: ${params.BIOGRAPHY}"
+                        echo "Toggle: ${params.TOGGLE}"
+                        echo "Choice: ${params.CHOICE}"
+                        echo "Password: ${params.PASSWORD}"
+                    """
+                }
                 
-//             }
-//         }
+            }
+        }
         stage('Test') { 
             steps {
                 script{
