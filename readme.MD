@@ -30,8 +30,6 @@ sudo systemctl enable jenkins
 ```
 
 ### plugins:
-* Stage view
-* pipeline utility steps
 
 ### Master Agent Architecture
 * Create credentials to connect agent
